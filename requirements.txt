@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+gunicorn>=22,<24
+Pillow>=10,<12
+qrcode>=7.4,<9
+urllib3>=2,<3
+dnspython>=2.6,<3

@@ -1,0 +1,10 @@
+__pycache__/
+venv/
+.venv/
+.uv/
+uv/
+.env
+.env.*
+!.env.example
+push.sh
+test.py
