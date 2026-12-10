@@ -35,11 +35,20 @@ A lightweight Flask-based API providing image utilities, YouTube lookups, web he
 
 ## Installation & Usage
 
-Clone the repository and enter its directory:
+Clone the repository and enter its directory using one of the following methods.
+
+**Using Git:**
 
 ```bash
-git clone <repository-url>
-cd <repository-directory>
+git clone https://github.com/sekaiservices/SAPI sekai_api
+cd sekai_api
+```
+
+**Using GitHub CLI (`gh`):**
+
+```bash
+gh repo clone sekaiservices/SAPI sekai_api
+cd sekai_api
 ```
 
 Make the scripts executable:
