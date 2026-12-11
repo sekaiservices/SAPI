@@ -131,6 +131,10 @@ class Config:
     cloudflared_token: str | None
     cloudflared_config: str | None
 
+    roleplay_cdn_index_url: str
+    roleplay_cdn_base_url: str
+    roleplay_refresh_interval: int
+
     @classmethod
     def from_env(cls, env=None) -> "Config":
         e = _environment(env)
@@ -177,6 +181,9 @@ class Config:
             cloudflared_enabled=_bool(e, "SAPI_CLOUDFLARED_ENABLED", False),
             cloudflared_token=_opt(e, "SAPI_CLOUDFLARED_TOKEN"),
             cloudflared_config=_opt(e, "SAPI_CLOUDFLARED_CONFIG") or _default_tunnel_config(),
+            roleplay_cdn_index_url=_str(e, "SAPI_ROLEPLAY_CDN_INDEX_URL", "https://cdn.sekaibot.top/roleplay-gifs/api.json"),
+            roleplay_cdn_base_url=_str(e, "SAPI_ROLEPLAY_CDN_BASE_URL", "https://cdn.sekaibot.top/roleplay-gifs"),
+            roleplay_refresh_interval=_int(e, "SAPI_ROLEPLAY_REFRESH_INTERVAL", 300, 60),
         )
 
 

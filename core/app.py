@@ -16,6 +16,7 @@ from api.text_routes import bp as text_bp
 from api.utility_routes import bp as utility_bp
 from api.web_routes import bp as web_bp
 from api.youtube_routes import bp as youtube_bp
+from api.roleplay_routes import bp as roleplay_bp
 
 PUBLIC_PATHS = {"/health", "/docs"}
 
@@ -70,6 +71,6 @@ def create_app() -> Flask:
         app.logger.exception("Unhandled error: %s", exc)
         return error_response(500, "internal_error", "An internal error occurred.")
 
-    for blueprint in (docs_bp, image_bp, youtube_bp, web_bp, text_bp, utility_bp):
+    for blueprint in (docs_bp, image_bp, youtube_bp, web_bp, text_bp, utility_bp, roleplay_bp):
         app.register_blueprint(blueprint)
     return app
